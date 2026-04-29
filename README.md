@@ -7,4 +7,4 @@ We do not collect, store, or share any personal data. All actions are performed 
 
 This app does not engage in spam, data selling, or third-party tracking.
 
-Contact: vaani@example.com
+Contact: piyushsahani675@gmail.com
