@@ -1,10 +1,13 @@
-"# vaani-privacy-policy" 
-This Privacy Policy applies to Automation Uploader by Vaani.
+# Vaani Studio Privacy Policy
 
-This application is built for personal use to automate Pinterest pin creation and publishing.
+This Privacy Policy applies to Vaani Studio by Vaani.
 
-We do not collect, store, or share any personal data. All actions are performed using the user's own authorized Pinterest account.
+Vaani Studio is an AI-assisted content workflow tool designed to help creators prepare Pinterest-ready product content, including titles, descriptions, hashtags, and scheduling suggestions.
 
-This app does not engage in spam, data selling, or third-party tracking.
+The application helps users organize and review content drafts before publishing. Users remain fully responsible for reviewing and approving each action performed on their Pinterest account.
 
-Contact: piyushsahani675@gmail.com
+We do not collect, sell, or share personal user data with third parties. Any authorized Pinterest access is used solely to provide requested functionality to the account owner.
+
+This application is not designed for spam, artificial engagement, or unauthorized automation.
+
+Contact: [piyushsahani675@gmail.com](mailto:piyushsahani675@gmail.com)
